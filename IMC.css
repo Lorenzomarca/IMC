@@ -1,0 +1,194 @@
+/* --- Variáveis de Estilo (Fácil de customizar) --- */
+:root {
+  --bg-color: #f0f2f5;
+  --card-bg: #ffffff;
+  --primary-color: #ffe600; /* Amarelo Neo-brutalista */
+  --success-color: #2ed573; /* Verde para sucesso */
+  --danger-color: #ff4757;  /* Vermelho para cancelar/alertas */
+  --dark-color: #1e1e1e;
+  --border-stroke: 4px solid #1e1e1e;
+  --box-shadow-main: 8px 8px 0px #1e1e1e;
+  --box-shadow-hover: 12px 12px 0px #1e1e1e;
+}
+
+/* --- Configurações Gerais --- */
+body {
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--dark-color);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  margin: 0;
+  padding: 20px;
+  gap: 24px;
+  box-sizing: border-box;
+}
+
+/* --- Cards Principais e Modais --- */
+.card, .modal-content, .modal-resultado {
+  width: 100%;
+  max-width: 340px;
+  padding: 28px;
+  background: var(--card-bg);
+  border: var(--border-stroke);
+  box-shadow: var(--box-shadow-main);
+  transition: all 0.2s ease;
+  box-sizing: border-box;
+}
+
+.card:hover {
+  transform: translate(-4px, -4px);
+  box-shadow: var(--box-shadow-hover);
+}
+
+/* --- Tipografia --- */
+.titulo h1 {
+  font-size: 32px;
+  font-weight: 900;
+  text-transform: uppercase;
+  margin: 0 0 20px 0;
+  line-height: 1.1;
+  letter-spacing: -1px;
+}
+
+.como {
+  width: 100%;
+  max-width: 340px;
+  background: var(--card-bg);
+  border: var(--border-stroke);
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+.como h2 {
+  margin-top: 0;
+  font-size: 20px;
+  text-transform: uppercase;
+}
+
+.como ol {
+  padding-left: 20px;
+  margin-bottom: 0;
+}
+
+.como li {
+  margin-bottom: 8px;
+  font-weight: 500;
+}
+
+/* --- Inputs Modernizados --- */
+.card__form h2 {
+  margin: 0 0 10px 0;
+  text-transform: uppercase;
+  font-size: 24px;
+}
+
+.input-group {
+  width: 100%;
+}
+
+.card__form input {
+  width: 100%;
+  padding: 12px;
+  border: var(--border-stroke);
+  font-size: 16px;
+  font-weight: 600;
+  font-family: inherit;
+  background-color: #fff;
+  box-sizing: border-box;
+  transition: all 0.15s ease;
+}
+
+.card__form input:focus {
+  outline: none;
+  background-color: var(--primary-color);
+  transform: translate(-2px, -2px);
+  box-shadow: 4px 4px 0px var(--dark-color);
+}
+
+/* --- Botões Neo-brutalistas --- */
+.card__button {
+  border: var(--border-stroke);
+  padding: 14px;
+  font-size: 16px;
+  font-weight: 800;
+  text-transform: uppercase;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  width: 100%;
+  display: block;
+  box-shadow: 4px 4px 0px var(--dark-color);
+}
+
+.card__button:hover {
+  transform: translate(-2px, -2px);
+  box-shadow: 6px 6px 0px var(--dark-color);
+}
+
+.card__button:active {
+  transform: translate(2px, 2px);
+  box-shadow: 2px 2px 0px var(--dark-color);
+}
+
+/* Cores dos botões */
+.btn-primary { background-color: var(--primary-color); color: var(--dark-color); }
+.btn-success { background-color: var(--success-color); color: var(--dark-color); }
+.btn-cancelar { background-color: var(--danger-color); color: #fff; }
+
+.botoes-container {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+/* --- Estrutura dos Modais (Overlay) --- */
+.modal {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  backdrop-filter: blur(4px); /* Suaviza o fundo atrás do modal */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 10;
+  padding: 20px;
+  box-sizing: border-box;
+}
+
+/* --- Box de Resultado Customizado --- */
+.resultado-box {
+  border: var(--border-stroke);
+  background-color: var(--primary-color);
+  padding: 20px;
+  margin: 20px 0;
+  text-align: center;
+  box-shadow: 4px 4px 0px var(--dark-color);
+}
+
+.imc-numero {
+  font-size: 48px;
+  font-weight: 900;
+  margin-bottom: 4px;
+  letter-spacing: -1px;
+}
+
+.imc-categoria {
+  font-size: 16px;
+  font-weight: 800;
+  text-transform: uppercase;
+  background: #fff;
+  display: inline-block;
+  padding: 4px 12px;
+  border: 2px solid var(--dark-color);
+}
+
+/* Controladora de visibilidade */
+.hidden {
+  display: none !important;
+}

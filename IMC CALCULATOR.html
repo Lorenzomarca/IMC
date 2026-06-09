@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Calculadora de IMC | Portfólio</title>
+    <link rel="stylesheet" href="IMC.css">
+</head>
+<body>
+
+    <main class="card">
+        <div class="titulo">
+            <h1>IMC Calculator</h1>
+        </div>
+        
+        <button id="button" class="card__button btn-primary">
+            <span class="start">Começar</span>
+        </button>
+    </main>
+    
+    <section class="como">
+        <h2>Como funciona?</h2>
+        <ol>
+            <li>Insira seu nome e peso em kg.</li>
+            <li>Insira sua altura em centímetros.</li>
+            <li>Descubra instantaneamente seu índice e classificação.</li>
+        </ol>
+    </section>
+
+    <div id="modal" class="modal hidden">
+        <div class="modal-content card__form">
+            <h2>Calcular IMC</h2>
+            <div class="input-group">
+                <input type="text" id="nome" placeholder="Seu nome" required>
+            </div>
+            <div class="input-group">
+                <input type="number" id="peso" placeholder="Peso (ex: 75)" required>
+            </div>
+            <div class="input-group">
+                <input type="number" id="altura" placeholder="Altura em cm (ex: 175)" required>
+            </div>
+            
+            <div class="botoes-container">
+                <button id="calcular" class="card__button btn-success">Calcular</button>
+                <button id="fechar" class="card__button btn-cancelar">Cancelar</button>
+            </div>
+        </div>
+    </div>
+
+    <div id="modalResultado" class="modal hidden">
+        <div class="modal-resultado">
+            <h2 id="nomeResultado">Resultado</h2>
+            <div class="resultado-box">
+                <div class="imc-numero" id="imcNumero">24.5</div>
+                <div class="imc-categoria" id="imcCategoria">Peso Ideal</div>
+            </div>
+            <button id="novoCalculo" class="btn-novo card__button btn-primary">Novo Cálculo</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
